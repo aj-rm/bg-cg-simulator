@@ -1,0 +1,3 @@
+ALTER TABLE public.card_effects ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.card_effect_chains ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.game_effects ENABLE ROW LEVEL SECURITY;

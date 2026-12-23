@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel administrativo | BG-CG Simulator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/pages/admin.js"></script>
+</head>
+<body class="flex min-h-screen flex-col bg-slate-950 text-slate-100">
+  <header class="border-b border-slate-800">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-4">
+      <a href="index.html" class="font-bold tracking-tight">BG-CG Simulator</a>
+      <a href="lobby.html" class="text-sm text-slate-300 hover:text-white">Volver al lobby</a>
+    </div>
+  </header>
+  <main class="mx-auto w-full max-w-6xl flex-1 px-6 py-16">
+    <p id="admin-message" role="status" aria-live="polite" class="text-sm text-slate-300">Comprobando permisos. Si tarda demasiado, comprueba tu conexión y recarga la página.</p>
+    <section id="admin-content" hidden>
+      <h1 class="text-4xl font-bold tracking-tight">Panel administrativo</h1>
+      <p class="mt-4 text-slate-400">Bienvenido. Las herramientas de administración estarán disponibles próximamente.</p>
+    </section>
+  </main>
+  <footer class="border-t border-slate-800 px-6 py-6 text-sm text-slate-400">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3">
+      <p>BG-CG Simulator &middot; Proyecto independiente y no comercial</p>
+      <p class="ml-auto">Unofficial Simulator - <a href="legal-notice.html" class="underline underline-offset-4 hover:text-slate-100">Legal Notice</a></p>
+    </div>
+  </footer>
+</body>
+</html>

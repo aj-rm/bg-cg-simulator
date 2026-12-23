@@ -21,6 +21,9 @@ An independent, non-commercial card game simulator developed for personal and re
 
 ## Frontend
 
-Open `frontend/index.html` in a browser to view the welcome page. jQuery and
-Tailwind CSS are loaded from CDNs, so an internet connection is required. The
-Tailwind Play CDN is intended for development, not production.
+Serve the `frontend` directory over HTTP (for example, run
+`python -m http.server 8000 --directory frontend` from the repository root) and
+open `http://localhost:8000`. The login uses the existing Supabase configuration
+and requires an account created in that project. Supabase, jQuery, and Tailwind
+CSS are loaded from CDNs, so an internet connection is required. The Tailwind
+Play CDN is intended for development, not production.
